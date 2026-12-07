@@ -8,7 +8,7 @@ const base = '/BU--'
 export default defineConfig({
   base,
   title: 'Brother Union',
-  description: '凝聚力量，共拓边界',
+  description: '始于三班，忠于整活 — 资阳中学高2024届3班 BU 野史与好汉档案馆',
   lang: 'zh-CN',
   head: [
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1.0' }],
@@ -19,18 +19,18 @@ export default defineConfig({
       'meta',
       {
         name: 'description',
-        content: 'Brother Union（BU）官方网站 — 非商业性质团体，展示组织历程、架构、成员风采、新闻动态与共享资料。凝聚力量，共拓边界。',
+        content: 'Brother Union（BU）官方网站 — 始于资阳中学高2024届3班，收录野史编年史、好汉表情包图鉴、顺哥圣旨与名场面纪事。联B抗梁，共拓边界。',
       },
     ],
     // og:url / og:image 必须是绝对地址，社交平台不会解析相对路径
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Brother Union' }],
-    ['meta', { property: 'og:title', content: 'Brother Union 官方网站' }],
+    ['meta', { property: 'og:title', content: 'Brother Union · 野史与好汉档案馆' }],
     [
       'meta',
       {
         property: 'og:description',
-        content: '非商业性质团体 · 志同道合 · 共同成长。凝聚力量，共拓边界。',
+        content: '始于三班 · 忠于整活 · 联B抗梁 · 半胱氨酸重点关照对象。',
       },
     ],
     ['meta', { property: 'og:url', content: 'https://zoneli894-prog.github.io/BU--/' }],
@@ -43,20 +43,14 @@ export default defineConfig({
     siteTitle: 'Brother Union',
     nav: [
       { text: '首页', link: '/' },
-      {
-        text: '关于我们',
-        items: [
-          { text: '历史沿革', link: '/history/' },
-          { text: '组织架构', link: '/structure/' },
-          { text: '人物介绍', link: '/members/' },
-        ],
-      },
-      { text: '新闻动态', link: '/news/' },
-      { text: '成员文章', link: '/articles/' },
-      { text: '资料库', link: '/resources/' },
+      { text: '野史编年史', link: '/history/' },
+      { text: '好汉图鉴', link: '/members/' },
+      { text: '六部架构', link: '/structure/' },
+      { text: '名场面纪事', link: '/news/' },
+      { text: '圣旨与典籍', link: '/articles/' },
       // 游戏为独立页面、无站内导航，新标签页打开以免访客无法返回本站
       {
-        text: '2048 小游戏',
+        text: 'BU 2048',
         link: '/2048/',
         target: '_blank',
         rel: 'noopener noreferrer',
@@ -72,21 +66,21 @@ export default defineConfig({
     sidebar: {
       '/news/': [
         {
-          text: '新闻动态',
+          text: '名场面纪事',
           items: [
-            { text: '全部文章', link: '/news/' },
+            { text: '全部名场面', link: '/news/' },
           ],
         },
       ],
     },
     socialLinks: [
-      { icon: 'github', link: 'https://github.com' },
+      { icon: 'github', link: 'https://github.com/zoneli894-prog/BU--' },
     ],
     footer: {
-      message: 'Brother Union — 非商业性质团体',
-      copyright: `Copyright © 2020-${new Date().getFullYear()} Brother Union`,
+      message: 'Brother Union — 资阳中学高2024届3班 · 联B抗梁统一战线',
+      copyright: `Copyright © 2018-${new Date().getFullYear()} Brother Union · 本站野史纯属同窗整活纪念`,
     },
-    outline: { label: '页面导航' },
+    outline: { label: '本页目录' },
     docFooter: { prev: '上一篇', next: '下一篇' },
     darkModeSwitchLabel: '外观',
     sidebarMenuLabel: '菜单',

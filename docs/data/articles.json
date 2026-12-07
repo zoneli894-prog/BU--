@@ -1,49 +1,43 @@
 {
   "articles": [
     {
-      "title": "论非商业组织的可持续发展路径",
-      "author": "谢事成",
+      "title": "顺哥圣旨全集：从一诊《反思诏》、蜗牛劝学Rap到「50+2」深夜破防",
+      "author": "陈延顺（顺哥）",
+      "authorAvatar": "/images/avatars/chen-yanshun.jpg",
+      "authorLink": "/members/chen-yanshun",
+      "date": "2024-01-14",
+      "category": "顺哥圣旨",
+      "summary": "原汁原味收录三班太上皇顺哥三大传世群聊圣旨与周姐深夜感言：既有前一秒无从说起、后一秒周末愉快的光速转折，也有令全班泪目的千字告白。",
+      "link": "/articles/imperial-decrees"
+    },
+    {
+      "title": "《资阳风云·黄大神传》考据：岱神、李美女、giao巫与梁山宇宙",
+      "author": "三班野史司",
+      "authorAvatar": "/images/avatars/huang-kejin.jpg",
+      "authorLink": "/members/huang-kejin",
+      "date": "2024-05-21",
+      "category": "江湖野史",
+      "summary": "深度解密三班流传最广的无厘头架空文学设定：为什么黄柯锦被称为黄大神？李美女为何惨遭绑架？梁山高层又是如何介入保释的？",
+      "link": "/articles/legend-of-daishen"
+    },
+    {
+      "title": "三班神图志：氢气尾气「找尸体办事」惨案、钢管舞季军与奇侠基曼",
+      "author": "BU 宣传部",
+      "authorAvatar": "/images/avatars/xie-shicheng.jpg",
       "authorLink": "/members/xie-shicheng",
-      "date": "2026-04-10",
-      "category": "学术思考",
-      "summary": "从 BU 的实践出发，探讨非商业性质团体如何在不依赖经济激励的情况下保持组织活力和成员凝聚力。",
-      "link": "/articles/sustainable-development"
+      "date": "2024-03-26",
+      "category": "江湖野史",
+      "summary": "盘点三班群聊史上最窒息的自动回复社死现场、百度百科同名撞梗奇观（丁瑞 & 阿尔伯塔省新闻）以及神秘特摄《太空的奇侠基曼》。",
+      "link": "/articles/corpse-and-memes"
     },
     {
-      "title": "我在 BU 的三年：从参与者到组织者",
-      "author": "杨仲燚",
-      "authorLink": "/members/yang-zhongyi",
-      "date": "2026-03-20",
-      "category": "成长感悟",
-      "summary": "回顾自己在 BU 三年的成长历程，从最初的活动参与者到如今的活动部部长，分享组织能力提升的点滴心得。",
-      "link": "/articles/my-three-years"
-    },
-    {
-      "title": "团队协作中的沟通艺术",
-      "author": "徐晨洛",
-      "authorLink": "/members/xu_chenluo",
-      "date": "2026-02-28",
-      "category": "学术思考",
-      "summary": "结合 BU 内部协作经验，探讨高效团队沟通的原则、方法和常见误区。",
-      "link": "/articles/communication-art"
-    },
-    {
-      "title": "2025 春季团建复盘：我们做对了什么",
-      "author": "杨仲燚",
-      "authorLink": "/members/yang-zhongyi",
-      "date": "2025-05-15",
-      "category": "活动复盘",
-      "summary": "对 2025 年春季团建活动进行系统复盘，总结成功经验和改进空间。",
-      "link": "/articles/spring-review-2025"
-    },
-    {
-      "title": "如何在团队中建立真正的信任",
-      "author": "李镇佑",
-      "authorLink": "/members/li-zhenyou",
-      "date": "2025-11-10",
-      "category": "成长感悟",
-      "summary": "信任不是口号，而是日复一日的行动积累。分享在 BU 管理实践中关于信任建立的思考。",
-      "link": "/articles/building-trust"
+      "title": "记事本里的青春：三班《班歌》手稿原图与艺体节合唱《你从未离去》",
+      "author": "高2024届3班全体",
+      "authorAvatar": "/images/events/school-badge.png",
+      "date": "2023-11-28",
+      "category": "传世典籍",
+      "summary": "完整保存 2022 年 Windows 记事本手敲《无标题 - 班歌》屏幕实拍与艺体节催泪合唱歌词档案。",
+      "link": "/articles/class-songs"
     }
   ]
 }

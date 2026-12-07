@@ -1,83 +1,272 @@
 {
   "groups": [
     {
-      "title": "创始人 / 名誉成员",
+      "title": "创世元老 · 太上顾问",
+      "subtitle": "从 2018 初一聚义到 2021 浴火立国的开山鼻祖",
       "members": [
         {
           "name": "吴诗迪",
+          "nickname": "老吴 / giao巫",
           "role": "创始人 · 名誉主席",
-          "quote": "志合者，不以山海为远",
+          "quote": "姐妹帮虽死，BU 当立！",
+          "avatar": "/images/avatars/wu-shidi.jpg",
           "link": "/members/wu-shidi"
         },
         {
           "name": "段旭东",
-          "role": "联合创始人 · 顾问",
-          "quote": "授人以鱼不如授人以渔",
+          "nickname": "老段 / 118操行战神",
+          "role": "联合创始人 · 太上顾问",
+          "quote": "嘴叼棒棒糖，照拿操行分第一",
+          "avatar": "/images/avatars/duan-xudong.jpg",
           "link": "/members/duan-xudong"
         }
       ]
     },
     {
-      "title": "现任核心层",
+      "title": "现任核心层 · 三巨头",
+      "subtitle": "BU 最高权力中枢（以及野史小说常驻主角团）",
       "members": [
         {
           "name": "李镇佑",
-          "role": "主席",
-          "quote": "以身作则，知行合一",
+          "nickname": "李美女",
+          "role": "现任主席",
+          "quote": "颜值镇场，谁敢再提《黄大神传》？",
+          "avatar": "/images/avatars/li-zhenyou.jpg",
           "link": "/members/li-zhenyou"
         },
         {
           "name": "魏江鸣",
+          "nickname": "老魏",
           "role": "副主席",
-          "quote": "细节决定成败",
+          "quote": "仰望苍穹45度，气势这一块没输过",
+          "avatar": "/images/avatars/wei-jiangming.jpg",
           "link": "/members/wei-jiangming"
         },
         {
           "name": "黎宇骋",
+          "nickname": "英语136战神",
           "role": "秘书长",
-          "quote": "效率源于秩序",
+          "quote": "手握小本本，专治群聊已读不回",
+          "avatar": "/images/avatars/li-yucheng.jpg",
           "link": "/members/li-yucheng"
         }
       ]
     },
     {
-      "title": "各部门骨干",
+      "title": "六部尚书 · 整活骨干",
+      "subtitle": "撑起联B抗梁、表情包量产与希沃换头工程的中流砥柱",
       "members": [
         {
+          "name": "徐晨洛",
+          "nickname": "城北徐公 / 徐工",
+          "role": "保皇部部长 · 2048作者",
+          "quote": "真蚌埠住了——联BU，抗梁山！",
+          "avatar": "/images/avatars/xu-chenluo.jpg",
+          "link": "/members/xu_chenluo"
+        },
+        {
           "name": "谢事成",
+          "nickname": "xsc / 人类高质量男性",
           "role": "宣传部部长",
-          "quote": "好的故事会自己传播",
+          "quote": "红巾绕颈，眼神锁定，谁与争锋",
+          "avatar": "/images/avatars/xie-shicheng.jpg",
           "link": "/members/xie-shicheng"
         },
         {
           "name": "蒋诗翰",
+          "nickname": "蒋狗 / jsh",
           "role": "外联部部长",
-          "quote": "每一次握手都是一扇新的窗",
+          "quote": "今日开心PK赛区永久形象大使",
+          "avatar": "/images/avatars/jiang-shihan.jpg",
           "link": "/members/jiang-shihan"
         },
         {
           "name": "杨仲燚",
+          "nickname": "德布罗燚 / 狒狒 / 扬四火",
           "role": "活动部部长",
-          "quote": "让每个人都有参与感",
+          "quote": "一手果酒一手杯，绿光打脸不吃亏",
+          "avatar": "/images/avatars/yang-zhongyi.jpg",
           "link": "/members/yang-zhongyi"
         },
         {
           "name": "张彭博",
+          "nickname": "monaz / 145屠榜王",
           "role": "技术部部长",
-          "quote": "技术为人服务",
+          "quote": "面无表情考145，顺手把桌面全换成.ico",
+          "avatar": "/images/avatars/zhang-pengbo.jpg",
           "link": "/members/zhang-pengbo"
         },
         {
           "name": "赖哲君",
+          "nickname": "赖总",
           "role": "财务部部长",
-          "quote": "每一分钱都花在刀刃上",
+          "quote": "只要笑得够灿烂，AA账单就不难算",
+          "avatar": "/images/avatars/lai-zhejun.jpg",
           "link": "/members/lai-zhejun"
+        }
+      ]
+    },
+    {
+      "title": "皇权、梁山与江湖传说",
+      "subtitle": "点击卡片可进入完整人物列传，细品三班宇宙核心设定",
+      "members": [
+        {
+          "name": "陈延顺",
+          "nickname": "cys / 半胱氨酸 / 顺哥",
+          "role": "三班班主任 · 圣旨颁布者",
+          "quote": "纵有千言万语无从说起……祝大家周末愉快！",
+          "avatar": "/images/avatars/chen-yanshun.jpg",
+          "link": "/members/chen-yanshun"
         },
         {
-          "name": "徐晨洛",
-          "role": "保皇部部长",
-          "quote": "联B抗梁",
-          "link": "/members/xu_chenluo"
+          "name": "黄柯锦",
+          "nickname": "岱神 / 黄大神",
+          "role": "资阳江湖传说总男主",
+          "quote": "放眼全资阳，有几个像岱神这般离奇？",
+          "avatar": "/images/avatars/huang-kejin.jpg",
+          "link": "/members/huang-kejin"
+        },
+        {
+          "name": "文基廷",
+          "nickname": "梁山好汉 · 处刑勇士",
+          "role": "梁山驻三班特使",
+          "quote": "注意看，这个男人昨晚小酌了几杯",
+          "avatar": "/images/avatars/wen-jiting.jpg",
+          "link": "/members/wen-jiting"
+        },
+        {
+          "name": "李科瑶",
+          "nickname": "嗑药 / 迈克尔·杰科瑶",
+          "role": "艺体节唱跳天王",
+          "quote": "音乐一响，三班舞台由我接管",
+          "avatar": "/images/avatars/li-keyao.jpg",
+          "link": "/members/li-keyao"
+        },
+        {
+          "name": "丁瑞",
+          "nickname": "王霸之气 / 钢管舞季军",
+          "role": "百度百科同名传奇",
+          "quote": "2011全国钢管舞锦标赛男子季军（百科认证）",
+          "avatar": "/images/avatars/ding-rui.jpg",
+          "link": "/members/ding-rui"
+        }
+      ]
+    },
+    {
+      "title": "三班群星 · 希沃桌面 .ico 表情包殿堂",
+      "subtitle": "当年曾被做成电脑图标占领教室白板的风云同窗与名师（点击卡片放大原图）",
+      "members": [
+        {
+          "name": "朱虹穆",
+          "nickname": "土拨鼠",
+          "role": "三班表情包常驻嘉宾",
+          "quote": "推一下眼镜，深藏功与名",
+          "avatar": "/images/avatars/zhu-hongmu.jpg"
+        },
+        {
+          "name": "李奇涵",
+          "nickname": "李强",
+          "role": "棒棒糖大佬",
+          "quote": "嘴里叼的不是烟，是高三的寂寞",
+          "avatar": "/images/avatars/li-qihan.jpg"
+        },
+        {
+          "name": "严双涛",
+          "nickname": "笑神",
+          "role": "快乐源泉担当",
+          "quote": "一张图自带穿透屏幕的哈哈哈哈音效",
+          "avatar": "/images/avatars/yan-shuangtao.jpg"
+        },
+        {
+          "name": "黄陈璘瑜",
+          "nickname": "凶狠你黄哥",
+          "role": "叼笔极限刷题王",
+          "quote": "嘴叼中性笔，眼神杀穿整张卷子",
+          "avatar": "/images/avatars/huangchen-linyu.jpg"
+        },
+        {
+          "name": "罗立西",
+          "nickname": "罗夕立",
+          "role": "前排沉思大师",
+          "quote": "名字正念倒念都是狠人",
+          "avatar": "/images/avatars/luo-lixi.jpg"
+        },
+        {
+          "name": "罗文浩",
+          "nickname": "西装大佬",
+          "role": "首席礼宾形象官",
+          "quote": "西装领带一站，全场自动安静",
+          "avatar": "/images/avatars/luo-wenhao.jpg"
+        },
+        {
+          "name": "张家琦",
+          "nickname": "假期",
+          "role": "全班最盼望的名字",
+          "quote": "高三学子每天都在呼唤他的名字",
+          "avatar": "/images/avatars/zhang-jiaqi.jpg"
+        },
+        {
+          "name": "李墁",
+          "nickname": "墁姐",
+          "role": "时尚头巾教母",
+          "quote": "豹纹头巾一披，气场两米八",
+          "avatar": "/images/avatars/li-man.jpg"
+        },
+        {
+          "name": "秦煦杨",
+          "nickname": "圣光主持 / 墁姐",
+          "role": "艺体节首席司仪",
+          "quote": "西装领结加高光，自带神明出场特效",
+          "avatar": "/images/avatars/qin-xuyang.jpg"
+        },
+        {
+          "name": "王雪颖",
+          "nickname": "王牛逼",
+          "role": "外号最霸气保持者",
+          "quote": "人狠话不多，外号说明一切",
+          "avatar": "/images/avatars/wang-xueying.jpg"
+        },
+        {
+          "name": "邓惊懿",
+          "nickname": "双目无神的鲸鱼",
+          "role": "早八精神状态代表",
+          "quote": "精准演绎高三早自习灵魂出窍态",
+          "avatar": "/images/avatars/deng-jingyi.jpg"
+        },
+        {
+          "name": "陈亭宇",
+          "nickname": "扣个脑壳先",
+          "role": "难题思考艺术家",
+          "quote": "遇事不决，先扣个脑壳理一下思路",
+          "avatar": "/images/avatars/chen-tingyu.jpg"
+        },
+        {
+          "name": "蒋旻阳",
+          "nickname": "jmy",
+          "role": "冷静观察员",
+          "quote": "静静看着你们在后排整活",
+          "avatar": "/images/avatars/jiang-minyang.jpg"
+        },
+        {
+          "name": "李坤潮",
+          "nickname": "球场闪电",
+          "role": "三班外线控卫",
+          "quote": "重心压到贴地，过人如过清晨马路",
+          "avatar": "/images/avatars/li-kunchao.jpg"
+        },
+        {
+          "name": "李泚钰",
+          "nickname": "泚钰兄",
+          "role": "冬日淡定帝",
+          "quote": "泰山崩于前而面不改色",
+          "avatar": "/images/avatars/li-ciyu.jpg"
+        },
+        {
+          "name": "王冬勤",
+          "nickname": "数学王老师",
+          "role": "特邀名师图鉴",
+          "quote": "曾与顺哥一同荣登希沃桌面.ico图标殿堂",
+          "avatar": "/images/avatars/wang-dongqin.jpg"
         }
       ]
     }

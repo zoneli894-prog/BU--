@@ -1,54 +1,46 @@
-# 新闻动态
+# 名场面纪事
 
-了解 BU 的最新活动、公告与成员故事。
+> 砍掉一切假大空通稿，只留三班最真实的高能现场。
+
+<script setup>
+import { withBase } from 'vitepress'
+</script>
 
 <div class="news-list">
 
-<a href="./spring-team-building-2026" class="news-card">
+<a :href="withBase('/news/brewing-legend-2023')" class="news-card">
   <div class="news-thumb">
-    <span>活</span>
+    <img :src="withBase('/images/events/brewing-man-2023.jpg')" alt="注意看，这个男人" loading="lazy" />
   </div>
   <div class="news-body">
-    <span class="news-tag">活动总结</span>
-    <h3 class="news-title">2026年度春季团建活动圆满举办</h3>
-    <p class="news-meta">2026-04-20 · 阅读约 5 分钟</p>
-    <p class="news-summary">本次春季团建以"同行·共进"为主题，组织了为期两天的户外拓展活动，参与成员超过 40 人，充分展现了 BU 的团队凝聚力。</p>
+    <span class="news-tag">弑神现场</span>
+    <h3 class="news-title">2023生物酿酒大赏暨《注意看，这个男人》公开处刑纪实</h3>
+    <p class="news-meta">2023-03-03 · 资阳中学高2021级3班教室</p>
+    <p class="news-summary">从自酿葡萄酒开坛品鉴、“三杯能壮英雄胆”对联展示，到文基廷把顺哥“昨晚小酌了几杯”截图投上希沃白板科普酒精伤肝——三班史上最勇一课全还原。</p>
   </div>
 </a>
 
-<a href="./core-interview-2026" class="news-card">
+<a :href="withBase('/news/art-festival-2023')" class="news-card">
   <div class="news-thumb">
-    <span>访</span>
+    <img :src="withBase('/images/events/yitijie-glow-feifei.jpg')" alt="高三艺体节" loading="lazy" />
   </div>
   <div class="news-body">
-    <span class="news-tag">成员专访</span>
-    <h3 class="news-title">对话核心层：BU 未来三年的发展方向</h3>
-    <p class="news-meta">2026-03-15 · 阅读约 8 分钟</p>
-    <p class="news-summary">主席李镇佑与副主席魏江鸣接受了专访，就 BU 的战略规划、成员培养以及社会公益等方面进行了深入交流。</p>
+    <span class="news-tag">高光名场面</span>
+    <h3 class="news-title">2023高三艺体节封神夜：绿光狒狒、高质量男性与希沃桌面换头奇案</h3>
+    <p class="news-meta">2023-12-02 · 高考倒计时 188 天</p>
+    <p class="news-summary">迈克尔·杰科瑶太空步炸场，秦煦杨圣光司仪，谢事成红围巾拿捏气质，德布罗燚惨遭双绿荧光棒贴脸开大，顺哥与满屏 .ico 大头贴桌面同框合影。</p>
   </div>
 </a>
 
-<a href="./leadership-change-2026" class="news-card">
+<a :href="withBase('/news/graduation-2024')" class="news-card">
   <div class="news-thumb">
-    <span>告</span>
+    <img :src="withBase('/images/events/grad-2024-photo.jpg')" alt="2024届3班毕业合照" loading="lazy" />
   </div>
   <div class="news-body">
-    <span class="news-tag">内部通告</span>
-    <h3 class="news-title">2026年各部门负责人换届通知</h3>
-    <p class="news-meta">2026-02-01 · 阅读约 3 分钟</p>
-    <p class="news-summary">经主席团审议批准，2026年度各部门负责人换届工作正式启动，欢迎符合条件的成员积极报名参选。</p>
-  </div>
-</a>
-
-<a href="./annual-review-2025" class="news-card">
-  <div class="news-thumb">
-    <span>回</span>
-  </div>
-  <div class="news-body">
-    <span class="news-tag">活动总结</span>
-    <h3 class="news-title">2025 年度回顾：BU 的成长与突破</h3>
-    <p class="news-meta">2025-12-30 · 阅读约 6 分钟</p>
-    <p class="news-summary">回顾 BU 在 2025 年的重要里程碑：战略升级、数字化转型推进、成员规模稳步增长，以及多个标志性项目的成功落地。</p>
+    <span class="news-tag">毕业本纪</span>
+    <h3 class="news-title">致青春·不散场：资阳中学高2024届3班毕业全家福与全员名录</h3>
+    <p class="news-meta">2024-04-27 · 定格时光</p>
+    <p class="news-summary">完整收录高2024届3班毕业大合照、四排同学精准站位表、班主任顺哥及科任名师合影，以及高考前夕的“国服韩信考神护体”玄学祝福。</p>
   </div>
 </a>
 

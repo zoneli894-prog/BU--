@@ -20,7 +20,7 @@
       <div class="hero-content">
         <div class="hero-overline">
           <span class="hero-line"></span>
-          <span class="hero-overline-text">EST. 2018</span>
+          <span class="hero-overline-text">EST. 2018 · 资阳中学高2024届3班</span>
           <span class="hero-line"></span>
         </div>
         <h1 class="hero-title">
@@ -28,14 +28,14 @@
           <span class="hero-title-space"> </span>
           <span class="hero-title-char" v-for="(char, i) in 'Union'" :key="'u'+i" :style="{animationDelay: (0.65 + i*0.05)+'s'}">{{ char }}</span>
         </h1>
-        <p class="hero-slogan">凝聚力量，共拓边界</p>
-        <p class="hero-subtitle">非商业性质团体 · 志同道合 · 共同成长</p>
+        <p class="hero-slogan">始于三班，忠于整活</p>
+        <p class="hero-subtitle">前「姐妹帮」正统续作 · 半胱氨酸（cys）重点关照团体 · 联B抗梁统一战线</p>
         <div class="hero-actions">
           <a :href="withBase('/history/')" class="hero-btn primary">
-            <span>了解更多</span>
+            <span>翻阅野史编年史</span>
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <a :href="withBase('/members/')" class="hero-btn secondary">认识我们</a>
+          <a :href="withBase('/members/')" class="hero-btn secondary">好汉与神仙图鉴</a>
         </div>
       </div>
     </section>
@@ -45,21 +45,20 @@
       <div class="section-inner vision-layout">
         <div class="vision-label reveal-item" :style="{ '--i': 0 }">
           <span class="vision-label-line"></span>
-          <span>ABOUT US</span>
+          <span>WHAT IS BU</span>
         </div>
         <div class="vision-text">
-          <h2 class="section-title reveal-item" :style="{ '--i': 1 }">组织愿景</h2>
+          <h2 class="section-title reveal-item" :style="{ '--i': 1 }">表面顶级智库，内核三班野史馆</h2>
           <p class="vision-lead reveal-item" :style="{ '--i': 2 }">
-            Brother Union（BU）是一个非商业性质的团体，致力于在共同的价值观和信念基础上，
-            凝聚一群志同道合的伙伴，共同探索个人成长与团队协作的无限可能。
+            Brother Union（简称 BU），发端于 2018 年初一的同窗初遇，经历过《肖申克的救赎》催生的「姐妹帮」地下时代，
+            在遭受班主任陈延顺（江湖代号 <strong>cys / 半胱氨酸</strong>）的雷霆定点打击后浴火重生，于 2021 年在<strong>资阳中学高2021级（2024届）3班</strong>正式建制。
           </p>
           <p class="reveal-item" :style="{ '--i': 3 }">
-            我们相信，真正的力量来自团结与信任。BU 通过建立开放、包容的交流平台，
-            鼓励每位成员发挥所长，在互助中实现自我价值，同时为集体的共同目标贡献力量。
+            这里没有三年战略白皮书，也没有高管圆桌黑话——只有讲台上的「今日开心PK」、生物酿酒课公开处刑顺哥的《注意看，这个男人》、
+            把全班好汉做成 <code>.ico</code> 偷偷换掉希沃白板桌面图标的深夜整活，以及「联B抗梁」与「蒋狗驯化」的史诗博弈。
           </p>
           <p class="reveal-item" :style="{ '--i': 4 }">
-            无论时代如何变迁，BU 始终坚守初心：以兄弟般的情谊为纽带，
-            以专业与热忱为驱动，在各自的领域中发光发热，共同书写属于我们的篇章。
+            2024 年盛夏奔赴山海，2026 年江湖重聚。无论哥几个散落何方，只要打开这座档案馆，耳边依然是顺哥那句：“纵有千言万语我却感觉无从说起……祝大家周末愉快，明天见！”
           </p>
         </div>
         <div class="vision-stats">
@@ -76,16 +75,50 @@
       </div>
     </section>
 
+    <!-- Featured Moments Gallery -->
+    <section class="gallery-section" ref="gallerySection">
+      <div class="section-inner">
+        <div class="section-header reveal-item" :style="{ '--i': 0 }">
+          <div>
+            <span class="section-eyebrow">HALL OF FAME</span>
+            <h2 class="section-title">镇馆名场面</h2>
+          </div>
+          <a :href="withBase('/history/')" class="view-all">
+            完整野史时间轴
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="moment-grid">
+          <a
+            v-for="(m, i) in moments"
+            :key="m.title"
+            :href="m.href"
+            class="moment-card reveal-item"
+            :style="{ '--i': 1 + i }"
+          >
+            <div class="moment-img-wrap">
+              <img :src="m.img" :alt="m.title" loading="lazy" />
+              <span class="moment-badge">{{ m.year }}</span>
+            </div>
+            <div class="moment-body">
+              <h3 class="moment-title">{{ m.title }}</h3>
+              <p class="moment-desc">{{ m.desc }}</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Latest News -->
     <section class="latest-section" ref="newsSection">
       <div class="section-inner">
         <div class="section-header reveal-item" :style="{ '--i': 0 }">
           <div>
-            <span class="section-eyebrow">LATEST NEWS</span>
-            <h2 class="section-title">最新动态</h2>
+            <span class="section-eyebrow">ARCHIVES &amp; LORE</span>
+            <h2 class="section-title">名场面纪事</h2>
           </div>
           <a :href="withBase('/news/')" class="view-all">
-            查看全部
+            查看全部纪事
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </div>
@@ -155,6 +188,7 @@ import { ref, onMounted, onUnmounted } from 'vue'
 import newsData from '../../data/home-news.json'
 
 const visionSection = ref(null)
+const gallerySection = ref(null)
 const newsSection = ref(null)
 const linksSection = ref(null)
 
@@ -163,23 +197,54 @@ const linksSection = ref(null)
 const revealArmed = ref(false)
 
 const stats = [
-  { value: '8', label: '年历程' },
-  { value: '42', label: '位成员' },
-  { value: '6', label: '大部门' },
-  { value: '100+', label: '场活动' },
+  { value: '2018', label: '命运齿轮始动' },
+  { value: '52', label: '三班满编战力(50+2)' },
+  { value: '6', label: '大抽象职能部' },
+  { value: '100%', label: '野史与包浆纯度' },
 ]
 
 // 滚到组织愿景时才从 0 递增上去，初始即为终值以免无 JS 时显示成 0
 const statDisplay = ref(stats.map(s => s.value))
 
+const moments = [
+  {
+    year: '2022.04',
+    title: '讲台「今日开心PK」世纪握手',
+    desc: '城北徐公与蒋狗在英语讲台同框竞技，奠定保皇部“蒋狗驯化工程”历史基调。',
+    img: withBase('/images/events/happy-pk-2022.jpg'),
+    href: withBase('/history/'),
+  },
+  {
+    year: '2023.03',
+    title: '《注意看，这个男人》公开处刑',
+    desc: '生物酿酒课上，梁山猛将文基廷把顺哥“昨晚小酌几杯”截图投上白板科普酒精伤肝。',
+    img: withBase('/images/events/brewing-man-2023.jpg'),
+    href: withBase('/news/brewing-legend-2023'),
+  },
+  {
+    year: '2023.12',
+    title: '高三艺体节：双绿荧光棒狒狒',
+    desc: '德布罗燚惨遭双持绿光贴脸打光，谢事成化身人类高质量男性，杰科瑶唱跳封神。',
+    img: withBase('/images/events/yitijie-glow-feifei.jpg'),
+    href: withBase('/news/art-festival-2023'),
+  },
+  {
+    year: '2024.04',
+    title: '资中2024届3班毕业全员定格',
+    desc: '致青春·不散场！从初中到高考，50+2 位同窗与顺哥共同写完三班本纪。',
+    img: withBase('/images/events/grad-2024-photo.jpg'),
+    href: withBase('/news/graduation-2024'),
+  },
+]
+
 const quickLinks = [
-  { icon: '⏳', label: '历史沿革', desc: '八年成长之路', href: withBase('/history/') },
-  { icon: '🏛', label: '组织架构', desc: '主席团与六大部门', href: withBase('/structure/') },
-  { icon: '👥', label: '人物介绍', desc: '认识每一位成员', href: withBase('/members/') },
-  { icon: '📚', label: '资料库', desc: '文档与资源下载', href: withBase('/resources/') },
-  { icon: '✍️', label: '成员文章', desc: '思考、感悟与复盘', href: withBase('/articles/') },
+  { icon: '📜', label: '野史编年史', desc: '从姐妹帮覆灭到2026重聚的完整本纪', href: withBase('/history/') },
+  { icon: '🦸', label: '好汉与神仙图鉴', desc: '真实包浆头像、江湖外号与人物列传', href: withBase('/members/') },
+  { icon: '🏛', label: '六部抽象架构', desc: '主席团、保皇部与半胱氨酸援助体系', href: withBase('/structure/') },
+  { icon: '📸', label: '名场面纪事', desc: '酿酒处刑、艺体节狂欢与毕业全名录', href: withBase('/news/') },
+  { icon: '🐉', label: '圣旨与传世典籍', desc: '顺哥反思诏、劝学Rap、黄大神传与班歌', href: withBase('/articles/') },
   // 2048 是独立页面、无站内导航，故新标签页打开，避免访客无法返回本站
-  { icon: '🎮', label: '2048 小游戏', desc: '合并 BU 成员卡片', href: withBase('/2048/'), newTab: true },
+  { icon: '🎮', label: 'BU 2048 小游戏', desc: '徐公手搓：合成三班好汉大头贴冲榜', href: withBase('/2048/'), newTab: true },
 ]
 
 const latestNews = newsData.news.map(item => ({
@@ -279,7 +344,7 @@ function initScrollReveal() {
     })
   }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' })
 
-  const sections = [visionSection.value, newsSection.value, linksSection.value]
+  const sections = [visionSection.value, gallerySection.value, newsSection.value, linksSection.value]
   sections.forEach(el => { if (el) revealObserver.observe(el) })
 }
 
@@ -813,6 +878,93 @@ onUnmounted(() => {
   letter-spacing: 0.1em;
 }
 
+/* ========== Featured Moments Gallery ========== */
+.gallery-section {
+  background: var(--vp-c-bg);
+}
+
+.moment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.moment-card {
+  background: var(--vp-c-bg);
+  border: 1px solid var(--bu-border);
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s ease;
+}
+
+.moment-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 34px rgba(26, 39, 68, 0.12);
+  border-color: var(--bu-gold);
+}
+
+.moment-img-wrap {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  background: var(--bu-navy-dark);
+}
+
+.moment-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.moment-card:hover .moment-img-wrap img {
+  transform: scale(1.05);
+}
+
+.moment-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  background: rgba(26, 39, 68, 0.88);
+  color: var(--bu-gold);
+  padding: 0.2rem 0.65rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+}
+
+.moment-body {
+  padding: 1rem 1.25rem 1.2rem;
+}
+
+.moment-title {
+  font-family: 'Noto Serif SC', 'Georgia', serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--bu-navy);
+  margin: 0 0 0.4rem;
+}
+
+.dark .moment-title {
+  color: var(--bu-gold-light);
+}
+
+.moment-desc {
+  font-size: 0.85rem;
+  color: var(--bu-text-light);
+  line-height: 1.6;
+  margin: 0;
+}
+
 /* ========== News ========== */
 .news-preview-grid {
   display: grid;
@@ -1135,6 +1287,7 @@ onUnmounted(() => {
     font-size: 1.6rem;
   }
 
+  .moment-grid,
   .news-preview-grid {
     grid-template-columns: 1fr;
     gap: 1rem;

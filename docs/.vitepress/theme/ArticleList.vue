@@ -35,11 +35,23 @@
               :href="withBase(article.authorLink)"
               class="article-author article-author--link"
             >
-              <span class="author-dot">{{ article.author[0] }}</span>
+              <img
+                v-if="article.authorAvatar"
+                :src="withBase(article.authorAvatar)"
+                :alt="article.author"
+                class="author-avatar-img"
+              />
+              <span v-else class="author-dot">{{ article.author[0] }}</span>
               {{ article.author }}
             </a>
             <span v-else class="article-author">
-              <span class="author-dot">{{ article.author[0] }}</span>
+              <img
+                v-if="article.authorAvatar"
+                :src="withBase(article.authorAvatar)"
+                :alt="article.author"
+                class="author-avatar-img"
+              />
+              <span v-else class="author-dot">{{ article.author[0] }}</span>
               {{ article.author }}
             </span>
           </div>
@@ -54,12 +66,15 @@ import { ref, computed } from 'vue'
 import { withBase } from 'vitepress'
 import articlesData from '../../data/articles.json'
 
-const categories = ['全部', '学术思考', '成长感悟', '活动复盘']
-const activeCat = ref('全部')
-
-// 文章清单来自 docs/data/articles.json，可在 CMS 后台「成员文章」中维护。
-// 注意：新增文章后需要在 CMS 里同步补一条清单记录，列表页才会显示。
 const articles = articlesData.articles
+const categories = computed(() => {
+  const set = new Set(['全部'])
+  articles.forEach((a) => {
+    if (a.category) set.add(a.category)
+  })
+  return Array.from(set)
+})
+const activeCat = ref('全部')
 
 const filtered = computed(() => {
   if (activeCat.value === '全部') return articles
@@ -196,5 +211,13 @@ const filtered = computed(() => {
   justify-content: center;
   font-size: 0.75rem;
   font-weight: 700;
+}
+
+.author-avatar-img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--bu-gold);
 }
 </style>

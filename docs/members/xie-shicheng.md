@@ -1,7 +1,9 @@
 ---
 name: 谢事成
+nickname: xsc / 人类高质量男性
 role: 宣传部部长
-quote: 好的故事会自己传播
+quote: 红巾绕颈，眼神锁定，谁与争锋
+avatar: /images/avatars/xie-shicheng.jpg
 ---
 
 <script setup>
@@ -10,21 +12,20 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 
 <MemberDetail
   name="谢事成"
+  nickname="xsc / 人类高质量男性"
   role="宣传部部长"
-  quote="好的故事会自己传播"
+  quote="红巾绕颈，眼神锁定，谁与争锋"
+  avatar="/images/avatars/xie-shicheng.jpg"
 />
 
-## 个人简介
+## 江湖本纪
 
-谢事成负责 BU 的品牌形象建设和内容传播，在社交媒体运营和活动宣传方面有着独到的见解。他善于发现和讲述 BU 内部的好故事，让更多人了解和认同 BU 的价值。
+谢事成，代号 **xsc**，BU 宣传部部长。深谙互联网抽象传播学真谛——别人做宣传靠写稿，他做宣传靠亲自贡献神图。从窄条裁切版《xsc 的死亡凝视》到 2023 高三艺体节夜场披上红围巾、精准拿捏《人类高质量男性》手势，每一帧都是馆藏级艺术品。
 
-## 主要贡献
+## 镇馆藏品
 
-- 建立了 BU 统一的视觉识别体系
-- 管理官方社交媒体账号，粉丝互动率持续增长
-- 策划了多篇高质量的活动报道和成员专访
-- 培养了一批具备内容创作能力的宣传骨干
+### 1. 窄幅名画：《眼神锁定》
+![xsc 经典眼神条](/images/events/eyes-xsc.jpg)
 
-## 传播理念
-
-> 最好的宣传不是自卖自夸，而是让参与者自发地成为传播者。
+### 2. 艺体节限定皮肤：《人类高质量男性》
+![谢事成艺体节“人类高质量男性”经典造型](/images/events/yitijie-hq-male.jpg)

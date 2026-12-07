@@ -1,7 +1,22 @@
 {
   "news": [
-    { "tag": "活动总结", "title": "2026年度春季团建活动圆满举办", "date": "2026.04.20", "link": "/BU--/news/spring-team-building-2026" },
-    { "tag": "成员专访", "title": "对话核心层：BU 未来三年的发展方向", "date": "2026.03.15", "link": "/BU--/news/core-interview-2026" },
-    { "tag": "内部通告", "title": "2026年各部门负责人换届通知", "date": "2026.02.01", "link": "/BU--/news/leadership-change-2026" }
+    {
+      "title": "生物酿酒大赏暨《注意看，这个男人》公开处刑纪实",
+      "date": "2023-03-03",
+      "tag": "弑神现场",
+      "link": "/news/brewing-legend-2023"
+    },
+    {
+      "title": "高三艺体节封神夜：绿光狒狒、高质量男性与希沃换头案",
+      "date": "2023-12-02",
+      "tag": "高光名场面",
+      "link": "/news/art-festival-2023"
+    },
+    {
+      "title": "致青春·不散场：资阳中学高2024届3班毕业全名录",
+      "date": "2024-04-27",
+      "tag": "毕业本纪",
+      "link": "/news/graduation-2024"
+    }
   ]
 }

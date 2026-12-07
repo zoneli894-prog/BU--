@@ -28,8 +28,11 @@ collections:
             widget: "list"
             fields:
               - {label: "年份", name: "year", widget: "string"}
+              - {label: "纪元标签", name: "tag", widget: "string", required: false}
               - {label: "标题", name: "title", widget: "string"}
               - {label: "描述", name: "desc", widget: "text"}
+              - {label: "配图路径", name: "image", widget: "image", required: false}
+              - {label: "配图图注", name: "caption", widget: "string", required: false}
 
   - name: "orgchart"
     label: "组织架构 (Org Chart)"
@@ -103,20 +106,23 @@ collections:
             widget: "list"
             fields:
               - {label: "分组名称", name: "title", widget: "string"}
+              - {label: "分组副标题", name: "subtitle", widget: "string", required: false}
               - label: "成员"
                 name: "members"
                 widget: "list"
                 fields:
                   - {label: "姓名", name: "name", widget: "string"}
-                  - {label: "职位", name: "role", widget: "string"}
-                  - {label: "格言", name: "quote", widget: "string"}
-                  - {label: "详情页链接", name: "link", widget: "string", hint: "例如 /members/li-zhenyou"}
+                  - {label: "外号", name: "nickname", widget: "string", required: false}
+                  - {label: "职位/头衔", name: "role", widget: "string"}
+                  - {label: "格言/梗", name: "quote", widget: "string"}
+                  - {label: "头像", name: "avatar", widget: "image", required: false}
+                  - {label: "详情页链接", name: "link", widget: "string", required: false, hint: "例如 /members/li-zhenyou（留空则为点击放大图鉴卡）"}
 
   - name: "articles-index"
-    label: "文章清单 (Article Index)"
+    label: "典籍清单 (Article Index)"
     files:
       - name: "articles"
-        label: "成员文章列表"
+        label: "圣旨与典籍列表"
         file: "docs/data/articles.json"
         fields:
           - label: "文章"
@@ -126,32 +132,15 @@ collections:
             fields:
               - {label: "标题", name: "title", widget: "string"}
               - {label: "作者", name: "author", widget: "string"}
+              - {label: "作者头像", name: "authorAvatar", widget: "image", required: false}
               - {label: "作者详情页链接", name: "authorLink", widget: "string", required: false, hint: "例如 /members/xie-shicheng"}
               - {label: "日期", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
-              - {label: "分类", name: "category", widget: "select", options: ["学术思考", "成长感悟", "活动复盘"]}
+              - {label: "分类", name: "category", widget: "select", options: ["顺哥圣旨", "江湖野史", "传世典籍"]}
               - {label: "摘要", name: "summary", widget: "text"}
-              - {label: "正文链接", name: "link", widget: "string", hint: "例如 /articles/sustainable-development"}
-
-  - name: "resources"
-    label: "资料库 (Resources)"
-    files:
-      - name: "resources"
-        label: "资料文件清单"
-        file: "docs/data/resources.json"
-        fields:
-          - label: "文件"
-            name: "files"
-            widget: "list"
-            summary: "{{fields.name}}"
-            fields:
-              - {label: "文件名", name: "name", widget: "string"}
-              - {label: "分类", name: "category", widget: "select", options: ["规章制度", "活动手册", "研究报告", "多媒体存档"]}
-              - {label: "格式", name: "format", widget: "string"}
-              - {label: "更新日期", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
-              - {label: "下载地址", name: "url", widget: "string", required: false, hint: "留空表示「待上传」。上传文件到 docs/public/files/ 后填 /files/文件名"}
+              - {label: "正文链接", name: "link", widget: "string", hint: "例如 /articles/imperial-decrees"}
 
   - name: "articles"
-    label: "成员文章正文 (Articles)"
+    label: "圣旨与典籍正文 (Articles)"
     folder: "docs/articles"
     create: true
     slug: "{{slug}}"
@@ -159,12 +148,12 @@ collections:
       - {label: "标题", name: "title", widget: "string"}
       - {label: "作者", name: "author", widget: "string"}
       - {label: "日期", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
-      - {label: "分类", name: "category", widget: "select", options: ["学术思考", "成长感悟", "活动复盘"]}
+      - {label: "分类", name: "category", widget: "select", options: ["顺哥圣旨", "江湖野史", "传世典籍"]}
       - {label: "摘要", name: "summary", widget: "text", required: false}
       - {label: "正文", name: "body", widget: "markdown"}
 
   - name: "news"
-    label: "新闻动态 (News)"
+    label: "名场面纪事 (News)"
     folder: "docs/news"
     create: true
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
@@ -172,16 +161,17 @@ collections:
       - {label: "标题", name: "title", widget: "string"}
       - {label: "日期", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
       - {label: "作者", name: "author", widget: "string", required: false}
-      - {label: "分类", name: "category", widget: "select", options: ["活动总结", "成员专访", "内部通告"], required: false}
+      - {label: "分类", name: "category", widget: "select", options: ["史诗现场", "高光名场面", "毕业本纪"], required: false}
       - {label: "正文", name: "body", widget: "markdown"}
 
   - name: "members"
-    label: "人物详情 (Members)"
+    label: "人物列传 (Members)"
     folder: "docs/members"
     create: true
     slug: "{{slug}}"
     fields:
       - {label: "姓名", name: "name", widget: "string"}
+      - {label: "外号", name: "nickname", widget: "string", required: false}
       - {label: "职位", name: "role", widget: "string"}
       - {label: "格言", name: "quote", widget: "string"}
       - {label: "头像", name: "avatar", widget: "image", required: false}

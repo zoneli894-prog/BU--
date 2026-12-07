@@ -2,6 +2,7 @@ node_modules/
 docs/.vitepress/cache/
 docs/.vitepress/.temp/
 docs/.vitepress/dist/
+docs/.vitepress/config.mts.timestamp-*.mjs
 *.log
 .DS_Store
 Thumbs.db
