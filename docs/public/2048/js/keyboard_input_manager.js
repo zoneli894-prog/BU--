@@ -2,7 +2,6 @@ function KeyboardInputManager() {
   this.events = {};
 
   if (window.navigator.msPointerEnabled) {
-    //Internet Explorer 10 style
     this.eventTouchstart    = "MSPointerDown";
     this.eventTouchmove     = "MSPointerMove";
     this.eventTouchend      = "MSPointerUp";
@@ -49,38 +48,47 @@ KeyboardInputManager.prototype.listen = function () {
     65: 3  // A
   };
 
-  // Respond to direction keys
   document.addEventListener("keydown", function (event) {
-    var modifiers = event.altKey || event.ctrlKey || event.metaKey ||
-                    event.shiftKey;
+    // 正在输入框输入昵称时，不拦截键盘事件（修复输入 W/A/S/D/R 误触移动或重开的旧 Bug）
+    var tag = event.target && event.target.tagName ? event.target.tagName.toUpperCase() : "";
+    if (tag === "INPUT" || tag === "TEXTAREA" || (event.target && event.target.isContentEditable)) {
+      return;
+    }
+
+    var modifiers = event.altKey || event.ctrlKey || event.metaKey || event.shiftKey;
     var mapped    = map[event.which];
 
     if (!modifiers) {
       if (mapped !== undefined) {
         event.preventDefault();
         self.emit("move", mapped);
+      } else if (event.which === 90) {
+        // Z key: undo one step
+        event.preventDefault();
+        self.emit("undo");
+      } else if (event.which === 82) {
+        // R key: restart
+        self.restart.call(self, event);
       }
-    }
-
-    // R key restarts the game
-    if (!modifiers && event.which === 82) {
-      self.restart.call(self, event);
     }
   });
 
-  // Respond to button presses
   this.bindButtonPress(".retry-button", this.restart);
   this.bindButtonPress(".restart-button", this.restart);
   this.bindButtonPress(".keep-playing-button", this.keepPlaying);
+  this.bindButtonPress(".undo-button", this.undo);
 
-  // Respond to swipe events
+  // Touch swipe events on the board
   var touchStartClientX, touchStartClientY;
   var gameContainer = document.getElementsByClassName("game-container")[0];
 
   gameContainer.addEventListener(this.eventTouchstart, function (event) {
+    if (event.target && event.target.closest && event.target.closest("a, button")) {
+      return;
+    }
     if ((!window.navigator.msPointerEnabled && event.touches.length > 1) ||
-        event.targetTouches.length > 1) {
-      return; // Ignore if touching with more than 1 finger
+        (event.targetTouches && event.targetTouches.length > 1)) {
+      return;
     }
 
     if (window.navigator.msPointerEnabled) {
@@ -92,20 +100,22 @@ KeyboardInputManager.prototype.listen = function () {
     }
 
     event.preventDefault();
-  });
+  }, { passive: false });
 
   gameContainer.addEventListener(this.eventTouchmove, function (event) {
     event.preventDefault();
-  });
+  }, { passive: false });
 
   gameContainer.addEventListener(this.eventTouchend, function (event) {
+    if (event.target && event.target.closest && event.target.closest("a, button")) {
+      return;
+    }
     if ((!window.navigator.msPointerEnabled && event.touches.length > 0) ||
-        event.targetTouches.length > 0) {
-      return; // Ignore if still touching with one or more fingers
+        (event.targetTouches && event.targetTouches.length > 0)) {
+      return;
     }
 
     var touchEndClientX, touchEndClientY;
-
     if (window.navigator.msPointerEnabled) {
       touchEndClientX = event.pageX;
       touchEndClientY = event.pageY;
@@ -116,12 +126,10 @@ KeyboardInputManager.prototype.listen = function () {
 
     var dx = touchEndClientX - touchStartClientX;
     var absDx = Math.abs(dx);
-
     var dy = touchEndClientY - touchStartClientY;
     var absDy = Math.abs(dy);
 
-    if (Math.max(absDx, absDy) > 10) {
-      // (right : left) : (down : up)
+    if (Math.max(absDx, absDy) > 12) {
       self.emit("move", absDx > absDy ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0));
     }
   });
@@ -137,8 +145,13 @@ KeyboardInputManager.prototype.keepPlaying = function (event) {
   this.emit("keepPlaying");
 };
 
+KeyboardInputManager.prototype.undo = function (event) {
+  event.preventDefault();
+  this.emit("undo");
+};
+
 KeyboardInputManager.prototype.bindButtonPress = function (selector, fn) {
   var button = document.querySelector(selector);
+  if (!button) return;
   button.addEventListener("click", fn.bind(this));
-  button.addEventListener(this.eventTouchend, fn.bind(this));
 };
