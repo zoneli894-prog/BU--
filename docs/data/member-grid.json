@@ -6,7 +6,7 @@
       "members": [
         {
           "name": "吴诗迪",
-          "nickname": "老吴 / giao巫",
+          "nickname": "老吴",
           "role": "创始人 · 名誉主席",
           "quote": "姐妹帮虽死，BU 当立！",
           "avatar": "/images/avatars/wu-shidi.jpg",
@@ -14,9 +14,9 @@
         },
         {
           "name": "段旭东",
-          "nickname": "老段 / 118操行战神",
+          "nickname": "老段 / 段diao",
           "role": "联合创始人 · 太上顾问",
-          "quote": "嘴叼棒棒糖，照拿操行分第一",
+          "quote": "英语147，操行118，嘴叼棒棒糖照拿第一",
           "avatar": "/images/avatars/duan-xudong.jpg",
           "link": "/members/duan-xudong"
         }
@@ -36,17 +36,17 @@
         },
         {
           "name": "魏江鸣",
-          "nickname": "老魏",
+          "nickname": "小红",
           "role": "副主席",
-          "quote": "仰望苍穹45度，气势这一块没输过",
+          "quote": "“江鸣”连写似“鸿”——仰望苍穹45度，气势没输过",
           "avatar": "/images/avatars/wei-jiangming.jpg",
           "link": "/members/wei-jiangming"
         },
         {
           "name": "黎宇骋",
-          "nickname": "英语136战神",
+          "nickname": "黎宇聘 / 英语136战神",
           "role": "秘书长",
-          "quote": "手握小本本，专治群聊已读不回",
+          "quote": "是骋不是聘！手握小本本，专治群聊已读不回",
           "avatar": "/images/avatars/li-yucheng.jpg",
           "link": "/members/li-yucheng"
         }
@@ -68,7 +68,7 @@
           "name": "谢事成",
           "nickname": "xsc / 人类高质量男性",
           "role": "宣传部部长",
-          "quote": "红巾绕颈，眼神锁定，谁与争锋",
+          "quote": "人类高质量宣传部长，眼神锁定谁与争锋",
           "avatar": "/images/avatars/xie-shicheng.jpg",
           "link": "/members/xie-shicheng"
         },
@@ -90,9 +90,9 @@
         },
         {
           "name": "张彭博",
-          "nickname": "monaz / 145屠榜王",
+          "nickname": "张老大爷 / 张伯伯",
           "role": "技术部部长",
-          "quote": "面无表情考145，顺手把桌面全换成.ico",
+          "quote": "老大爷面无表情考145，顺手把桌面全换成.ico",
           "avatar": "/images/avatars/zhang-pengbo.jpg",
           "link": "/members/zhang-pengbo"
         },
@@ -107,8 +107,8 @@
       ]
     },
     {
-      "title": "皇权、梁山与江湖传说",
-      "subtitle": "点击卡片可进入完整人物列传，细品三班宇宙核心设定",
+      "title": "皇权、梁山与江湖名角",
+      "subtitle": "点击卡片可进入完整人物列传，直击《荆轲刺秦王》与《黄大神传》核心卡司",
       "members": [
         {
           "name": "陈延顺",
@@ -117,6 +117,30 @@
           "quote": "纵有千言万语无从说起……祝大家周末愉快！",
           "avatar": "/images/avatars/chen-yanshun.jpg",
           "link": "/members/chen-yanshun"
+        },
+        {
+          "name": "罗文浩",
+          "nickname": "荆轲",
+          "role": "《荆轲刺秦王》领衔主演 · 刺客",
+          "quote": "图穷教鞭见，讲台刺秦王！",
+          "avatar": "/images/avatars/luo-wenhao.jpg",
+          "link": "/members/luo-wenhao"
+        },
+        {
+          "name": "李泚钰",
+          "nickname": "丑丑",
+          "role": "《荆轲刺秦王》领衔主演 · 秦王",
+          "quote": "讲台绕柱走，谁在门口偷拍朕？",
+          "avatar": "/images/avatars/li-ciyu.jpg",
+          "link": "/members/li-ciyu"
+        },
+        {
+          "name": "张致远",
+          "nickname": "giao巫",
+          "role": "刺秦VIP吃瓜席 · 《黄大神传》正神",
+          "quote": "前排左座笑看荆轲刺秦，深藏功与名",
+          "avatar": "/images/avatars/zhang-zhiyuan.jpg",
+          "link": "/members/zhang-zhiyuan"
         },
         {
           "name": "黄柯锦",
@@ -164,7 +188,7 @@
           "avatar": "/images/avatars/zhu-hongmu.jpg"
         },
         {
-          "name": "李奇涵",
+          "name": "李奇函",
           "nickname": "李强",
           "role": "棒棒糖大佬",
           "quote": "嘴里叼的不是烟，是高三的寂寞",
@@ -172,8 +196,8 @@
         },
         {
           "name": "严双涛",
-          "nickname": "笑神",
-          "role": "快乐源泉担当",
+          "nickname": "眼霜套",
+          "role": "谐音梗之王 · 快乐源泉",
           "quote": "一张图自带穿透屏幕的哈哈哈哈音效",
           "avatar": "/images/avatars/yan-shuangtao.jpg"
         },
@@ -192,13 +216,6 @@
           "avatar": "/images/avatars/luo-lixi.jpg"
         },
         {
-          "name": "罗文浩",
-          "nickname": "西装大佬",
-          "role": "首席礼宾形象官",
-          "quote": "西装领带一站，全场自动安静",
-          "avatar": "/images/avatars/luo-wenhao.jpg"
-        },
-        {
           "name": "张家琦",
           "nickname": "假期",
           "role": "全班最盼望的名字",
@@ -214,8 +231,8 @@
         },
         {
           "name": "秦煦杨",
-          "nickname": "圣光主持 / 墁姐",
-          "role": "艺体节首席司仪",
+          "nickname": "秦哥",
+          "role": "艺体节圣光首席司仪",
           "quote": "西装领结加高光，自带神明出场特效",
           "avatar": "/images/avatars/qin-xuyang.jpg"
         },
@@ -250,22 +267,15 @@
         {
           "name": "李坤潮",
           "nickname": "球场闪电",
-          "role": "三班外线控卫",
+          "role": "三班外线控卫 · 数学136",
           "quote": "重心压到贴地，过人如过清晨马路",
           "avatar": "/images/avatars/li-kunchao.jpg"
         },
         {
-          "name": "李泚钰",
-          "nickname": "泚钰兄",
-          "role": "冬日淡定帝",
-          "quote": "泰山崩于前而面不改色",
-          "avatar": "/images/avatars/li-ciyu.jpg"
-        },
-        {
           "name": "王冬勤",
-          "nickname": "数学王老师",
+          "nickname": "数学王·冬勤",
           "role": "特邀名师图鉴",
-          "quote": "曾与顺哥一同荣登希沃桌面.ico图标殿堂",
+          "quote": "不是普通数学老师，是「数学王 · 冬勤」！",
           "avatar": "/images/avatars/wang-dongqin.jpg"
         }
       ]

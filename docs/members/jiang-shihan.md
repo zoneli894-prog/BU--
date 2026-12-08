@@ -28,3 +28,6 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 - **希沃桌面 `.ico` 笑脸王**：其歪头露齿大笑的 `.ico` 图标感染力极强，看一眼就能让人忘记高三刷题的痛苦。
 
 ![讲台「今日开心PK」历史现场（右为蒋诗翰）](/images/events/happy-pk-2022.jpg)
+
+### 物理与生物双科前五领奖台
+![物理前五领奖：左一为蒋狗，左二黎宇聘，右二小红，右一岱神](/images/events/award-phy-top5.jpg)

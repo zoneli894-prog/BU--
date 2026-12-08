@@ -208,11 +208,11 @@ const statDisplay = ref(stats.map(s => s.value))
 
 const moments = [
   {
-    year: '2022.04',
-    title: '讲台「今日开心PK」世纪握手',
-    desc: '城北徐公与蒋狗在英语讲台同框竞技，奠定保皇部“蒋狗驯化工程”历史基调。',
-    img: withBase('/images/events/happy-pk-2022.jpg'),
-    href: withBase('/history/'),
+    year: '2023.11',
+    title: '课间实景大片《荆轲刺秦王》',
+    desc: '罗文浩执教鞭怒刺秦王李泚钰（丑丑），左前排 giao巫（张致远）憋笑吃瓜，25秒原片在线放映！',
+    img: withBase('/images/events/jingke-stab.jpg'),
+    href: withBase('/news/jingke-assassination'),
   },
   {
     year: '2023.03',
@@ -224,7 +224,7 @@ const moments = [
   {
     year: '2023.12',
     title: '高三艺体节：双绿荧光棒狒狒',
-    desc: '德布罗燚惨遭双持绿光贴脸打光，谢事成化身人类高质量男性，杰科瑶唱跳封神。',
+    desc: '德布罗燚惨遭双持绿光贴脸打光，城北徐公披红围巾拿捏气质，杰科瑶唱跳封神。',
     img: withBase('/images/events/yitijie-glow-feifei.jpg'),
     href: withBase('/news/art-festival-2023'),
   },
@@ -1236,6 +1236,20 @@ onUnmounted(() => {
   }
 }
 
+.dark .section-title,
+.dark .vision-lead,
+.dark .stat-number,
+.dark .news-preview-title,
+.dark .quick-link {
+  color: var(--bu-gold-light);
+}
+
+.dark .section-eyebrow,
+.dark .vision-label,
+.dark .view-all {
+  color: var(--bu-gold);
+}
+
 /* ========== Responsive ========== */
 @media (max-width: 768px) {
   /* 手机上 36 秒的持续动画不值得那点电，背景固定在初始构图即可 */
@@ -1293,21 +1307,47 @@ onUnmounted(() => {
     gap: 1rem;
   }
 
+  .moment-img-wrap {
+    height: 185px;
+  }
+
+  .moment-body {
+    padding: 0.9rem 1rem 1.05rem;
+  }
+
+  .quick-link {
+    padding: 0.9rem 1rem;
+    gap: 0.9rem;
+  }
+
+  .quick-link-arrow {
+    opacity: 0.6;
+    transform: none;
+  }
+
   .vision-stats {
     flex-wrap: wrap;
   }
 
   .stat-item {
     flex: 0 0 50%;
+    box-sizing: border-box;
+    padding: 0.85rem 0.5rem;
     border-bottom: 1px solid var(--bu-border);
   }
 
-  .stat-item:nth-child(2) {
+  .stat-item:nth-child(2),
+  .stat-item:nth-child(4) {
     border-right: none;
   }
 
+  .stat-item:nth-child(3),
+  .stat-item:nth-child(4) {
+    border-bottom: none;
+  }
+
   .stat-number {
-    font-size: 2.2rem;
+    font-size: 1.9rem;
   }
 }
 

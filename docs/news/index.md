@@ -8,6 +8,18 @@ import { withBase } from 'vitepress'
 
 <div class="news-list">
 
+<a :href="withBase('/news/jingke-assassination')" class="news-card">
+  <div class="news-thumb">
+    <img :src="withBase('/images/events/jingke-stab.jpg')" alt="荆轲刺秦王" loading="lazy" />
+  </div>
+  <div class="news-body">
+    <span class="news-tag">原片放映</span>
+    <h3 class="news-title">课间实景大片《荆轲刺秦王》：图穷教鞭见、绕讲台走与门缝偷拍破功实录</h3>
+    <p class="news-meta">25秒珍贵原片直放 · 罗文浩(荆轲) × 李泚钰(丑丑) × 张致远(giao巫)</p>
+    <p class="news-summary">前门门缝潜伏实拍！罗文浩手执伸缩教鞭怒刺秦王李泚钰，张致远稳坐左前排VIP席全程憋笑围观，结尾全员发现狗仔一秒破功。</p>
+  </div>
+</a>
+
 <a :href="withBase('/news/brewing-legend-2023')" class="news-card">
   <div class="news-thumb">
     <img :src="withBase('/images/events/brewing-man-2023.jpg')" alt="注意看，这个男人" loading="lazy" />
@@ -26,9 +38,9 @@ import { withBase } from 'vitepress'
   </div>
   <div class="news-body">
     <span class="news-tag">高光名场面</span>
-    <h3 class="news-title">2023高三艺体节封神夜：绿光狒狒、高质量男性与希沃桌面换头奇案</h3>
+    <h3 class="news-title">2023高三艺体节封神夜：绿光狒狒、红围巾徐公与希沃桌面换头奇案</h3>
     <p class="news-meta">2023-12-02 · 高考倒计时 188 天</p>
-    <p class="news-summary">迈克尔·杰科瑶太空步炸场，秦煦杨圣光司仪，谢事成红围巾拿捏气质，德布罗燚惨遭双绿荧光棒贴脸开大，顺哥与满屏 .ico 大头贴桌面同框合影。</p>
+    <p class="news-summary">迈克尔·杰科瑶太空步炸场，秦哥圣光司仪，城北徐公红围巾拿捏气质，德布罗燚惨遭双绿荧光棒贴脸开大，顺哥与满屏 .ico 大头贴桌面同框合影。</p>
   </div>
 </a>
 

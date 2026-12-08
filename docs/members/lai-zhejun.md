@@ -28,3 +28,8 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 - **BU 财政大总管**：团建聚餐精算师，致力于把每一分预算精准转化为烤肉与快乐。
 
 ![高二酿酒活动现场：后排居中微笑围观者即赖总](/images/events/brewing-pour-2023.jpg)
+
+### 领奖台常客：年级进步C位 & 小组表彰
+![年级进步表彰：正中C位手拿奖品者即赖总](/images/events/award-progress.jpg)
+
+![小组表彰：右三为赖总，左一为谢事成](/images/events/award-group-xsc-lai.jpg)

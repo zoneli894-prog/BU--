@@ -45,13 +45,19 @@
 }
 
 .dark {
-  --vp-c-bg: #111;
-  --vp-c-bg-soft: #1a1a1a;
-  --vp-c-bg-alt: #222;
-  --vp-c-text-1: #e8e4dc;
-  --vp-c-text-2: #a0a0a0;
-  --bu-border: #333;
-  --vp-c-border: #333;
+  --vp-c-bg: #141821;
+  --vp-c-bg-soft: #1b2130;
+  --vp-c-bg-alt: #232b3d;
+  --vp-c-text-1: #ece8df;
+  --vp-c-text-2: #aab4c3;
+  --bu-ivory: #181e2c;
+  --bu-ivory-dark: #232b3e;
+  --bu-text: #ece8df;
+  --bu-text-light: #aab4c3;
+  --bu-border: #2d374d;
+  --vp-c-border: #2d374d;
+  --vp-c-brand-1: var(--bu-gold);
+  --vp-c-brand-2: var(--bu-gold-light);
 }
 
 /* === Global Styles === */
@@ -96,9 +102,32 @@ body:has(.bu-home) .VPDocFooter {
 }
 
 /* === Home Hero Customization === */
-.vp-doc h1 {
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
   color: var(--bu-navy);
+}
+
+.vp-doc h1 {
   font-weight: 700;
+}
+
+.dark .vp-doc h1,
+.dark .vp-doc h2,
+.dark .vp-doc h3,
+.dark .news-title,
+.dark .org-node:not(.root) .org-node-title {
+  color: var(--bu-gold-light);
+}
+
+.dark .news-tag,
+.dark .cat-btn.active {
+  background: var(--bu-gold);
+  color: var(--bu-navy-dark);
+}
+
+.vp-doc img {
+  border-radius: 8px;
 }
 
 /* === Timeline Styles === */
@@ -498,6 +527,32 @@ body:has(.bu-home) .VPDocFooter {
   color: var(--bu-text-light);
 }
 
+/* === Embedded Video Player === */
+.bu-video-box {
+  margin: 1.5rem 0 2rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--bu-gold);
+  background: #0a1120;
+  box-shadow: 0 10px 32px rgba(26, 39, 68, 0.16);
+}
+
+.bu-video {
+  width: 100%;
+  max-height: 540px;
+  display: block;
+  background: #000;
+}
+
+.bu-video-caption {
+  margin: 0 !important;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--bu-gold-light);
+  background: var(--bu-navy);
+}
+
 /* === Resource Table === */
 .resource-table {
   width: 100%;
@@ -790,38 +845,240 @@ body:has(.bu-home) .VPDocFooter {
   scroll-margin-top: calc(var(--vp-nav-height, 64px) + 1rem);
 }
 
-/* === Responsive === */
+/* === Responsive (Mobile & Tablet) === */
 @media (max-width: 768px) {
+  /* 修复编年史在手机端因 :nth-child(odd/even) 权重更高保持 47% 宽度 + 双层内边距挤压导致的“细长条”问题 */
+  .bu-timeline {
+    padding: 0.75rem 0 1.5rem;
+  }
+
   .bu-timeline::before {
-    left: 20px;
+    left: 10px;
+    width: 2.5px;
+    transform: none;
   }
 
-  .timeline-item {
-    width: calc(100% - 50px);
-    margin-left: 50px !important;
+  .timeline-item,
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    width: calc(100% - 28px) !important;
+    margin-left: 28px !important;
+    padding: 0 0 1.15rem 0 !important;
     text-align: left !important;
+    box-sizing: border-box;
   }
 
-  .timeline-item::before {
-    left: -40px !important;
+  .timeline-item::before,
+  .timeline-item:nth-child(odd)::before,
+  .timeline-item:nth-child(even)::before {
+    left: -24px !important;
     right: auto !important;
+    top: 1.05rem;
+    width: 14px;
+    height: 14px;
+    border-width: 2.5px;
+  }
+
+  .timeline-card {
+    padding: 1rem 1.05rem;
+    border-radius: 10px;
+  }
+
+  .timeline-title {
+    font-size: 1.05rem;
+    line-height: 1.4;
+  }
+
+  .timeline-desc {
+    font-size: 0.88rem;
+    line-height: 1.65;
+  }
+
+  .timeline-figure img {
+    max-height: 200px;
+  }
+
+  /* 好汉图鉴手机端双列紧凑排布，避免一屏只塞一张大卡无尽下拉 */
+  .member-group-block {
+    margin-bottom: 1.75rem;
+  }
+
+  .member-group-title {
+    font-size: 1.2rem;
+  }
+
+  .member-group-subtitle {
+    font-size: 0.82rem;
   }
 
   .member-grid {
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 1rem 0 1.5rem;
+  }
+
+  .member-card {
+    padding: 1.1rem 0.7rem 0.95rem;
+    border-radius: 12px;
+  }
+
+  .member-avatar {
+    width: 78px;
+    height: 78px;
+    margin-bottom: 0.6rem;
+    border-width: 2.5px;
+    font-size: 1.5rem;
+  }
+
+  .member-name {
+    font-size: 1rem;
+  }
+
+  .member-nickname {
+    font-size: 0.68rem;
+    padding: 0.1rem 0.45rem;
+    max-width: 100%;
+    box-sizing: border-box;
+    word-break: break-word;
+  }
+
+  .member-role {
+    font-size: 0.76rem;
+    line-height: 1.35;
+  }
+
+  .member-quote {
+    font-size: 0.76rem;
+    line-height: 1.45;
+    margin-bottom: 0.5rem;
+  }
+
+  .member-more {
+    font-size: 0.72rem;
+  }
+
+  /* 弹窗适配窄屏 */
+  .bu-lightbox {
+    padding: 0.85rem;
+  }
+
+  .bu-lightbox-card {
+    padding: 1.35rem 1rem 1.15rem;
+    max-height: 88vh;
+    overflow-y: auto;
+  }
+
+  .bu-lightbox-close {
+    width: 34px;
+    height: 34px;
+    top: 0.55rem;
+    right: 0.6rem;
+    z-index: 2;
+  }
+
+  .bu-lightbox-img {
+    width: 190px;
+    height: 190px;
+  }
+
+  .bu-lightbox-img--wide {
+    width: 100%;
+    height: auto;
+    max-height: 58vh;
+  }
+
+  /* 名场面纪事卡片手机端竖排 */
+  .news-list {
+    gap: 1.1rem;
   }
 
   .news-card {
     flex-direction: column;
+    gap: 0.85rem;
+    padding: 1rem;
   }
 
   .news-thumb {
     width: 100%;
-    min-height: 100px;
+    height: 180px;
+    min-height: 150px;
+  }
+
+  .news-thumb img {
+    max-height: 180px;
+  }
+
+  .news-title {
+    font-size: 1.05rem;
+    line-height: 1.4;
+  }
+
+  .news-summary {
+    font-size: 0.86rem;
+  }
+
+  /* 六部架构图手机端无缝纵向串联，消除悬空断线 */
+  .org-tree {
+    padding: 1rem 0;
+    width: 100%;
+  }
+
+  .org-col {
+    width: 100%;
+    max-width: 310px;
+  }
+
+  .org-node {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 0.85rem 1rem;
+  }
+
+  .org-connector {
+    height: 20px;
   }
 
   .org-branch {
     flex-direction: column;
     align-items: center;
+    gap: 0;
+    width: 100%;
+  }
+
+  .org-branch > .org-col:first-child > .org-connector {
+    display: none;
+  }
+
+  /* 视频播放器手机端自适应 */
+  .bu-video-box {
+    margin: 1rem 0 1.5rem;
+    border-radius: 10px;
+  }
+
+  .bu-video {
+    max-height: 62vh;
+  }
+
+  .bu-video-caption {
+    font-size: 0.78rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  /* 分类筛选按钮紧凑排布 */
+  .category-filter {
+    gap: 0.4rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .cat-btn {
+    padding: 0.35rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .member-grid {
+    grid-template-columns: 1fr;
   }
 }

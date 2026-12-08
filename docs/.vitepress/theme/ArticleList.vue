@@ -220,4 +220,27 @@ const filtered = computed(() => {
   object-fit: cover;
   border: 1.5px solid var(--bu-gold);
 }
+.dark .article-title {
+  color: var(--bu-gold-light);
+}
+
+.dark .article-tag {
+  background: var(--bu-gold);
+  color: var(--bu-navy-dark);
+}
+
+@media (max-width: 768px) {
+  .article-card {
+    padding: 1.1rem 1rem;
+  }
+
+  .article-title {
+    font-size: 1.05rem;
+  }
+
+  .article-summary {
+    font-size: 0.86rem;
+    margin-bottom: 0.75rem;
+  }
+}
 </style>
