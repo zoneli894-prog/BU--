@@ -46,3 +46,8 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 ![2024年7月团建 KTV 嗨唱](/images/events/jsh-ktv-sing.jpg)
 
 ![麻将桌前运筹帷幄](/images/events/jsh-mahjong.jpg)
+
+### 3. 2025 新春麻将回头杀 & 2026 盛夏圆桌干饭
+![2025年2月新春团建：麻将桌回头抓拍](/images/events/reunion-jsh-2502mj.jpg)
+
+![2026年8月盛夏团建：大圆桌干饭特写](/images/events/reunion-jsh-dinner.jpg)

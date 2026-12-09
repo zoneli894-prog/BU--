@@ -34,7 +34,12 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 
 ![豆包 AI 二创小丑造型](/images/events/xsc-ai-clown.jpg)
 
-### 3. 小组排名表彰与进步天团合影
+### 3. 团建近影：穿 BROTHER UNION 文化衫现身烧烤局 & 2026 比赞
+![2025年7月暑期团建：身穿 BROTHER UNION 文化衫微笑](/images/events/reunion-xsc-bbq.jpg)
+
+![2026年8月盛夏团建：前排比赞微笑](/images/events/reunion-xsc-2608.jpg)
+
+### 4. 小组排名表彰与进步天团合影
 ![小组表彰现场：左一为谢事成，右三为赖总](/images/events/award-group-xsc-lai.jpg)
 
 ![年级进步较大领奖合影](/images/events/award-progress.jpg)

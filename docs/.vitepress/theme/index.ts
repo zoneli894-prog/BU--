@@ -7,6 +7,8 @@ import OrgChart from './OrgChart.vue'
 import MemberGrid from './MemberGrid.vue'
 import MemberDetail from './MemberDetail.vue'
 import ArticleList from './ArticleList.vue'
+import PersonalityQuiz from './PersonalityQuiz.vue'
+import BuTarot from './BuTarot.vue'
 
 export default {
   extends: DefaultTheme,
@@ -17,5 +19,7 @@ export default {
     app.component('MemberGrid', MemberGrid)
     app.component('MemberDetail', MemberDetail)
     app.component('ArticleList', ArticleList)
+    app.component('PersonalityQuiz', PersonalityQuiz)
+    app.component('BuTarot', BuTarot)
   },
 } satisfies Theme

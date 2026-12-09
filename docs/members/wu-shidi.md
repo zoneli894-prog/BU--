@@ -38,6 +38,9 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 
 ![老吴大笑抓拍](/images/events/wushidi-laugh.jpg)
 
+### 3. 2025 暑期团建：球衣烧烤局喝水抓拍
+![2025年7月暑期团建：球衣现身围炉烧烤局](/images/events/reunion-wsd-bbq.jpg)
+
 ## 语录
 
 > 姐妹帮的覆灭教会我们一个道理：硬刚 cys 是没有前途的，得建保皇部。

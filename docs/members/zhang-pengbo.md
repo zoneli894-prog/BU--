@@ -29,3 +29,6 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 
 ### 2. 教室后排淡定凝视（右上穿白连帽卫衣者）
 ![教室经典抓拍：后排右上为张伯伯](/images/events/classroom-2op.jpg)
+
+### 3. 2026 盛夏团建：标志性淡定大爷蹲姿
+![2026年8月盛夏团建：张老大爷前排稳坐如钟](/images/events/reunion-zpb-2608.jpg)

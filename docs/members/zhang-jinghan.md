@@ -27,5 +27,7 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 ### 1. 专注操作时刻
 ![张景涵专注玩手机](/images/events/zjh-phone.jpg)
 
-### 2. 团建沙发松弛躺平态
+### 2. 团建沙发松弛躺平态 & 2025 暑期烧烤现场
 ![张景涵团建沙发躺平](/images/events/zjh-sofa.jpg)
+
+![2025年7月暑期团建：荧光绿T恤淡定烤肉](/images/events/reunion-zjh-bbq.jpg)

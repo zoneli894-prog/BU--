@@ -33,3 +33,10 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 ![年级进步表彰：正中C位手拿奖品者即赖总](/images/events/award-progress.jpg)
 
 ![小组表彰：右三为赖总，左一为谢事成](/images/events/award-group-xsc-lai.jpg)
+
+## 团建近影
+
+### 2024 毕业首聚举碗干杯 & 2025 暑期团建淡定干饭
+![2024年7月毕业首聚：哆啦A梦白T举碗干杯](/images/events/reunion-lzj-hotpot.jpg)
+
+![2025年7月暑期团建：围炉烧烤桌前淡定品鉴](/images/events/reunion-lzj-bbq.jpg)

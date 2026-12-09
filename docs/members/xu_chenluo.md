@@ -36,3 +36,6 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 
 ### 3. 年级进步天团领奖（左起后排戴眼镜微笑者）
 ![年级进步较大表彰天团](/images/events/award-progress.jpg)
+
+### 4. 2025 暑期团建：围炉烧烤侧颜
+![2025年7月暑期团建：城北徐公围炉烤肉现场](/images/events/reunion-xcl-bbq.jpg)

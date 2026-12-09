@@ -30,7 +30,14 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 ### 2. 2023 高三艺体节名画：《幽冥绿光》
 ![双绿荧光棒下巴打光名场面](/images/events/yitijie-glow-feifei.jpg)
 
-### 3. 2025 暑期团建：《染·钟楼谜团》风云人物 & 暗光邪魅一笑
+### 3. 2025 暑期团建：《染·钟楼谜团》& 全员横向公主抱名场面
+![杨仲燚在染钟楼谜团桌面特写](/images/events/reunion-yzy-clock-table.jpg)
+
+![2025年7月团建：被兄弟们横向公主抱抬起](/images/events/reunion-carry-feifei.jpg)
+
 ![杨仲燚在染钟楼谜团现场留影](/images/events/yzy-clocktower.jpg)
+
+### 4. 2026 盛夏团建：麻将桌《闭目悟道》名画 & 暗光邪魅一笑
+![2026年8月麻将房名场面：德布罗燚仰头闭目悟道](/images/events/reunion-mj-zen.jpg)
 
 ![暗光邪魅一笑特写](/images/events/yzy-dark-smile.jpg)

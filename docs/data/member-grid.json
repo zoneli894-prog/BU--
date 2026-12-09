@@ -202,11 +202,12 @@
           "avatar": "/images/avatars/yan-shuangtao.jpg"
         },
         {
-          "name": "黄陈璘瑜",
+          "name": "黄陈磷瑜",
           "nickname": "凶狠你黄哥",
-          "role": "叼笔极限刷题王",
+          "role": "梁山猛将 · 叼笔极限刷题王",
           "quote": "嘴叼中性笔，眼神杀穿整张卷子",
-          "avatar": "/images/avatars/huangchen-linyu.jpg"
+          "avatar": "/images/avatars/huangchen-linyu.jpg",
+          "link": "/members/huangchen-linyu"
         },
         {
           "name": "罗立西",

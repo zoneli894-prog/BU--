@@ -33,3 +33,10 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 ![化学前五名：小红（右一），左二为giao巫张致远，右二黎宇聘](/images/events/award-chem-top5.jpg)
 
 ![生物前五名：小红（右二）获顺哥半胱氨酸本命真传](/images/events/award-bio-top5.jpg)
+
+## 团建近影
+
+### 3. 2025 暑期团建：炭火烧烤硬核撸串 & 近照留影
+![2025年7月暑期团建：专心干饭撸串](/images/events/reunion-wjm-bbq.jpg)
+
+![2025年7月暑期团建近照](/images/events/reunion-wjm-closeup.jpg)

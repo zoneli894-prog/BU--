@@ -48,12 +48,20 @@ export default defineConfig({
       { text: '六部架构', link: '/structure/' },
       { text: '名场面纪事', link: '/news/' },
       { text: '圣旨与典籍', link: '/articles/' },
-      // 游戏为独立页面、无站内导航，新标签页打开以免访客无法返回本站
       {
-        text: 'BU 2048',
-        link: '/2048/',
-        target: '_blank',
-        rel: 'noopener noreferrer',
+        text: '游艺神殿',
+        items: [
+          { text: '🏛 游艺大厅', link: '/games/' },
+          { text: '🔮 你是哪种 BU 人格', link: '/games/personality' },
+          { text: '🃏 BU 塔罗神谕殿', link: '/games/tarot' },
+          // 游戏为独立页面、无站内导航，新标签页打开以免访客无法返回本站
+          {
+            text: '🎮 BU 2048',
+            link: '/2048/',
+            target: '_blank',
+            rel: 'noopener noreferrer',
+          },
+        ],
       },
       // 后台独立托管在 Netlify，新标签页打开以保留官网浏览位置
       {
@@ -64,6 +72,16 @@ export default defineConfig({
       },
     ],
     sidebar: {
+      '/games/': [
+        {
+          text: '皇家游艺殿',
+          items: [
+            { text: '游艺大厅', link: '/games/' },
+            { text: '🔮 你是哪种 BU 人格', link: '/games/personality' },
+            { text: '🃏 BU 塔罗神谕殿', link: '/games/tarot' },
+          ],
+        },
+      ],
       '/news/': [
         {
           text: '名场面纪事',

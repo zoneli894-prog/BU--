@@ -33,3 +33,8 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 
 ### 2. 化学前五名领奖台（左二）
 ![化学前五名：左二为张致远，右二黎宇聘，右一小红](/images/events/award-chem-top5.jpg)
+
+### 3. 团建近影：麻将桌稳坐钓鱼台 & 2026 剪刀手
+![2025年2月新春团建：麻将桌淡定指挥](/images/events/reunion-zzy-mj.jpg)
+
+![2026年8月盛夏团建：hello world 白T比耶](/images/events/reunion-zzy-2608.jpg)

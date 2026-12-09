@@ -101,15 +101,47 @@ body:has(.bu-home) .VPDocFooter {
   margin-top: 0;
 }
 
-/* === Home Hero Customization === */
+/* === Home Hero & Imperial Sanctuary Customization === */
+.VPNavBar {
+  border-bottom: 1px solid rgba(201, 169, 110, 0.24) !important;
+}
+
+.VPNavBarTitle .title {
+  font-family: var(--vp-font-family-display);
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
 .vp-doc h1,
 .vp-doc h2,
 .vp-doc h3 {
+  font-family: var(--vp-font-family-serif);
   color: var(--bu-navy);
+  letter-spacing: 0.02em;
 }
 
 .vp-doc h1 {
   font-weight: 700;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--bu-gold);
+}
+
+.vp-doc h2 {
+  border-top-color: rgba(201, 169, 110, 0.28);
+}
+
+.vp-doc blockquote {
+  border-left: 3px solid var(--bu-gold);
+  background: var(--bu-ivory);
+  padding: 0.85rem 1.2rem;
+  border-radius: 0 8px 8px 0;
+  color: var(--bu-text);
+}
+
+.vp-doc img {
+  border-radius: 10px;
+  border: 1px solid rgba(201, 169, 110, 0.25);
+  box-shadow: 0 6px 22px rgba(15, 26, 46, 0.08);
 }
 
 .dark .vp-doc h1,
@@ -322,7 +354,7 @@ body:has(.bu-home) .VPDocFooter {
 
 .member-card {
   background: var(--vp-c-bg);
-  border: 1px solid var(--bu-border);
+  border: 1px solid rgba(201, 169, 110, 0.28);
   border-radius: 16px;
   padding: 1.6rem 1.25rem 1.35rem;
   text-align: center;
@@ -332,16 +364,35 @@ body:has(.bu-home) .VPDocFooter {
   display: flex;
   flex-direction: column;
   align-items: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(15, 26, 46, 0.04);
   transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
+    transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.32s ease,
+    border-color 0.32s ease;
+}
+
+.member-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--bu-gold), transparent);
+  opacity: 0.35;
+  transition: opacity 0.3s ease;
 }
 
 .member-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 30px rgba(26, 39, 68, 0.12);
+  transform: translateY(-5px);
+  box-shadow: 0 14px 34px rgba(15, 26, 46, 0.14);
   border-color: var(--bu-gold);
+}
+
+.member-card:hover::before {
+  opacity: 1;
 }
 
 .member-avatar {

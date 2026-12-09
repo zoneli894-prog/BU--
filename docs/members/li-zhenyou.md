@@ -31,3 +31,13 @@ import MemberDetail from '../.vitepress/theme/MemberDetail.vue'
 ![出土文物：四大天王早期证件照（左一为李美女）](/images/events/f4-childhood.jpg)
 
 ![年级进步表彰：右后排镇场者即李美女](/images/events/award-progress.jpg)
+
+## 团建近影
+
+### 1. 2025 暑期团建：微笑特写 & 围炉烤肉
+![2025年7月暑期团建微笑近照](/images/events/reunion-lzy-smile.jpg)
+
+![2025年7月团建：围炉自助烧烤现场](/images/events/reunion-lzy-bbq.jpg)
+
+### 2. 2025 新春团建：麻将桌镇场微笑
+![2025年2月新春团建麻将局](/images/events/reunion-lzy-mahjong.jpg)
