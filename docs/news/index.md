@@ -8,6 +8,18 @@ import { withBase } from 'vitepress'
 
 <div class="news-list">
 
+<a :href="withBase('/news/reunions-2022-2026')" class="news-card">
+  <div class="news-thumb">
+    <img :src="withBase('/images/events/tb-2507-group.jpg')" alt="BU 历届团建全纪实" loading="lazy" />
+  </div>
+  <div class="news-body">
+    <span class="news-tag">团建全集</span>
+    <h3 class="news-title">BU 历届团建全纪实（2022–2026）：从秦哥帅气出场到六度线下大集结</h3>
+    <p class="news-meta">2022.04 – 2026.08 · 含《秦哥帅气出场》原片 & 6届精选现场</p>
+    <p class="news-summary">完整串联 2022 初代团建、2024 毕业首聚、2025 新春台球与暑期《染·钟楼谜团》烧烤，以及 2026 两度大集结，附 Gitee 共享档案库入口。</p>
+  </div>
+</a>
+
 <a :href="withBase('/news/jingke-assassination')" class="news-card">
   <div class="news-thumb">
     <img :src="withBase('/images/events/jingke-stab.jpg')" alt="荆轲刺秦王" loading="lazy" />

@@ -69,6 +69,11 @@ export default defineConfig({
           text: '名场面纪事',
           items: [
             { text: '全部名场面', link: '/news/' },
+            { text: '历届团建全纪实 (2022–2026)', link: '/news/reunions-2022-2026' },
+            { text: '《荆轲刺秦王》原片放映', link: '/news/jingke-assassination' },
+            { text: '2023 生物酿酒公开处刑', link: '/news/brewing-legend-2023' },
+            { text: '2023 高三艺体节封神夜', link: '/news/art-festival-2023' },
+            { text: '2024 届 3 班毕业全家福', link: '/news/graduation-2024' },
           ],
         },
       ],

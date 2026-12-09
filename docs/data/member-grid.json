@@ -6,7 +6,7 @@
       "members": [
         {
           "name": "吴诗迪",
-          "nickname": "老吴",
+          "nickname": "老吴 / 唔西迪西",
           "role": "创始人 · 名誉主席",
           "quote": "姐妹帮虽死，BU 当立！",
           "avatar": "/images/avatars/wu-shidi.jpg",
@@ -160,9 +160,9 @@
         },
         {
           "name": "李科瑶",
-          "nickname": "嗑药 / 迈克尔·杰科瑶",
-          "role": "艺体节唱跳天王",
-          "quote": "音乐一响，三班舞台由我接管",
+          "nickname": "李总 / 嗑药 / 迈克尔·杰科瑶",
+          "role": "艺体节唱跳天王 · 前初一班长",
+          "quote": "音乐一响，三班舞台由我接管（初2018级1班班长认证）",
           "avatar": "/images/avatars/li-keyao.jpg",
           "link": "/members/li-keyao"
         },
@@ -232,9 +232,18 @@
         {
           "name": "秦煦杨",
           "nickname": "秦哥",
-          "role": "艺体节圣光首席司仪",
-          "quote": "西装领结加高光，自带神明出场特效",
-          "avatar": "/images/avatars/qin-xuyang.jpg"
+          "role": "艺体节圣光首席司仪 · 第一次团建主角",
+          "quote": "薄荷绿裤配白帽，自带神明出场特效",
+          "avatar": "/images/avatars/qin-xuyang.jpg",
+          "link": "/members/qin-xuyang"
+        },
+        {
+          "name": "张景涵",
+          "nickname": "小眼睛",
+          "role": "三班淡定哥 · 团建常驻嘉宾",
+          "quote": "眼睛眯成一条缝，江湖风云全看透",
+          "avatar": "/images/avatars/zhang-jinghan.jpg",
+          "link": "/members/zhang-jinghan"
         },
         {
           "name": "王雪颖",
